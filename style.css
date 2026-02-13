@@ -1,0 +1,150 @@
+/* تصميم الصفحة كخلفية متدرجة متحركة */
+body {
+    margin: 0; /* إزالة الهوامش الافتراضية */
+    font-family: "Cairo", sans-serif; /* نوع الخط */
+    background: linear-gradient(260deg,#d16ba5,#86a8e7,#5ffbf1); /* تدرج لوني */
+    background-size: 600% 600%; /* لجعل الحركة سلسة */
+    animation: gradient 18s ease infinite; /* تشغيل حركة الخلفية */
+}
+
+/* حركة الخلفية */
+@keyframes gradient {
+    0% {background-position: 0% 50%;}  /* بداية الحركة */
+    50% {background-position: 100% 50%;} /* منتصف الحركة */
+    100% {background-position: 0% 50%;} /* الرجوع للبداية */
+}
+
+/* الحاوية التي تحتوي كل شيء */
+.container {
+    width: 75%; /* عرض الحاوية */
+    margin: 50px auto; /* توسيطها */
+    text-align: center; /* محاذاة العناصر في الوسط */
+    color: #fff; /* لون النص الأبيض */
+}
+
+/* العنوان الرئيسي */
+h2 {
+    font-size: 2.8em; /* حجم كبير */
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3); /* ظل خلف النص */
+}
+
+/* صندوق عداد الطلاب */
+.counter {
+    font-size: 1.3em; /* حجم النص */
+    background: rgba(255,255,255,0.25); /* خلفية شفافة */
+    padding: 10px 25px; /* مساحة داخلية */
+    display: inline-block; /* حجم مناسب */
+    border-radius: 15px; /* زوايا دائرية */
+    backdrop-filter: blur(8px); /* تأثير زجاجي */
+}
+
+/* شريط البحث */
+.search {
+    width: 60%; /* عرض كبير */
+    padding: 12px; /* مساحة داخلية */
+    border-radius: 15px; /* زوايا مدورة */
+    background: rgba(255,255,255,0.9); /* خلفية شبه شفافة */
+    border: none; /* بدون حدود */
+    margin-bottom: 20px; /* مسافة تحت العنصر */
+    transition: 0.3s; /* حركة عند التفاعل */
+}
+
+/* تكبير البحث عند الضغط */
+.search:focus {
+    transform: scale(1.05);
+}
+
+/* تصميم الجدول بشكل جذاب */
+table {
+    width: 100%; /* ملء الشاشة */
+    border-collapse: collapse; /* دمج حدود الجدول */
+    background: rgba(255,255,255,0.95); /* خلفية شبه بيضاء */
+    border-radius: 20px; /* زوايا ناعمة */
+    overflow: hidden; /* إخفاء الزوائد */
+}
+
+/* رأس الجدول */
+th {
+    padding: 15px;
+    background: linear-gradient(45deg,#36d1dc,#5b86e5); /* تدرج أزرق جميل */
+    color: white; /* لون النص */
+    font-size: 1.2em;
+}
+
+/* خلايا الجدول */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee; /* خط فاصل ناعم */
+    font-weight: 600;
+}
+
+/* زر التعديل */
+.edit {
+    background-color: #1dd1a1; /* اللون الأخضر */
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer; /* يد عند التأشير */
+    transition: 0.3s;
+}
+
+/* زر التعديل عند المرور */
+.edit:hover {
+    transform: scale(1.1); /* تكبير */
+}
+
+/* زر الحذف */
+.delete {
+    background-color: #ff6b6b; /* اللون الأحمر */
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* زر الحذف عند المرور */
+.delete:hover {
+    transform: scale(1.1);
+    background-color: #ff4b4b; /* لون أحمر أغمق */
+}
+
+/* صندوق إضافة الطالب */
+.box {
+    background: rgba(255,255,255,0.95); /* خلفية شبه بيضاء */
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25); /* ظل جميل */
+    max-width: 450px; /* عرض محدد */
+    margin: auto; /* توسيط */
+}
+
+/* حقول الإدخال داخل النموذج */
+.box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc; /* إطار خفيف */
+    font-size: 1.1em;
+}
+
+/* زر الحفظ */
+.box button {
+    width: 100%; /* عرض كامل */
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(45deg,#c81c4d,#17a673); /* تدرج لوني جميل */
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* تكبير زر الحفظ عند المرور */
+.box button:hover {
+    transform: scale(1.05);
+}
